@@ -9,3 +9,5 @@ Pull requests what need doing:
 * boosting posts into/out of communities
 * account deletion
 * make vertical images more vertical
+* dark mode
+* totally invisible to those that are logged out privacy setting
