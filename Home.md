@@ -7,7 +7,7 @@ Pull requests what need doing:
 * fix absent users community voting problem
 * username changing
 * boosting posts into/out of communities
-* account deletion
+* account deletion + styles.css cleanup/possibly splitting it into more than one file
 * make vertical images more vertical
 * dark mode
 * totally invisible to those that are logged out privacy setting
