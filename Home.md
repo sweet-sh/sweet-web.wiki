@@ -11,3 +11,5 @@ Pull requests what need doing:
 * make vertical images more vertical
 * dark mode + styles.css cleanup/possibly splitting it into more than one file
 * totally invisible to those that are logged out privacy setting
+* vote comments
+* editing posts/comments?
