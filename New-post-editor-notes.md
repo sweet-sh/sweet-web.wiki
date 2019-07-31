@@ -41,3 +41,5 @@ HTML for link previews with the x and arrow:
 </a>
 ```
 something like that. Fill in the "...loading..."s and the image after the request to sweet for that information completes.
+
+todo: fix the weird url input box aura clipping thing
