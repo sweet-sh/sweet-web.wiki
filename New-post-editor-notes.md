@@ -49,4 +49,4 @@ attach listener for touchstart and mousedown to the move handle when the preview
 both call prepareImageForMoving, which seem to work
 the main assumption that seems to need to be corrected in moveimagecont is that all of the elements will be the same height. will need to get the height and position of the before if moving up and the after if moving down
 otherwise, the basic event sequence seems to hold up
-test what happens if an upload fails or a link preview is declared invalid and the element is removed while it's floating
+test what happens if an upload fails or a link preview is declared invalid and the element is removed while it's floating. or. just trigger a mouseup and a touchend if there's an error, i guess, i think it can just be done on document? actually, we'll see
