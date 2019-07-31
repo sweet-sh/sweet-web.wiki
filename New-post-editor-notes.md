@@ -43,3 +43,9 @@ HTML for link previews with the x and arrow:
 something like that. Fill in the "...loading..."s and the image after the request to sweet for that information completes.
 
 todo: fix the weird url input box aura clipping thing, some people give us weirdly proportioned images, like those jQuery motherfuckers
+
+rearranging breakdown:
+attach listener for touchstart and mousedown to the move handle when the preview is created
+both call prepareImageForMoving, which seem to work
+the main assumption that seems to need to be corrected in moveimagecont is that all of the elements will be the same height. will need to get the height and position of the before if moving up and the after if moving down
+otherwise, the basic event sequence seems to hold up
