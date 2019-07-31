@@ -16,3 +16,28 @@ This assumes that no element will be moved more than one element up within one m
 
 When the post is made:
 The check for emptiness still stands, actually. Either send the HTML to the server and parse it for the non-text elements or suck it up and send the quill delta and turn that to html and also the image, embed, and link preview arrays.
+
+Server-side:
+Maybe change that regex to take t= into account?
+
+HTML for link previews with the x and arrow:
+```
+<a class="link-preview-container{{#eq embed.type "video"}} embedded-video-preview{{/eq}}" target="_blank" rel="noopener noreferrer" embedurl="{{embed.embedUrl}}" href="{{embed.linkUrl}}">
+    <div style="display:flex;justify-content:center;position:relative;">
+        <img class="link-preview-image {{#eq embed.type "video"}}embedded-video-preview-image{{/eq}}" src="/images/spinner.gif" />
+        {{#eq embed.type "video"}}
+            <i class="fas fa-play-circle link-preview-icon" style="color: white;filter: drop-shadow(0 0 2px rgba(0,0,0,0.5));position: absolute;font-size: 30px;align-self: center;"></i>
+        {{/eq}}
+    </div>
+    <div class="link-preview-text-container">
+        <span class="link-preview-title">...loading...</span>
+        <span class="link-preview-description">...loading...</span>
+        <span class="link-preview-domain">...loading...</span>
+    </div>
+<div class="preview-controls">
+    <a href="javascript:void(0)" class="image-control image-clear" title="Clear"><i class="fas fa-times"></i></a>
+    <a href="javascript:void(0)" class="image-control image-move" title="Move" ondragstart="return false;" ondrop="return false;"><i class="fas fa-arrows-alt"></i></a>
+  </div>
+</a>
+```
+something like that. Fill in the "...loading..."s and the image after the request to sweet for that information completes.
